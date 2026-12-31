@@ -36,4 +36,17 @@ public class EmployeeEntity {
     private Date connectedDate;
     private Date resignationDate;
     private Double salary;
+
+    public Integer getId() { return id; }
+    public void setId(Integer id) { this.id = id; }
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+    public String getPassWord() { return passWord; }
+    public void setPassWord(String passWord) { this.passWord = passWord; }
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
+    public UserRole getRole() { return role; }
+    public void setRole(UserRole role) { this.role = role; }
+    public Boolean getIsDisable() { return isDisable; }
+    public void setIsDisable(Boolean isDisable) { this.isDisable = isDisable; }
 }

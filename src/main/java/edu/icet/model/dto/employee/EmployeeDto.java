@@ -5,6 +5,7 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import lombok.ToString;
+import com.fasterxml.jackson.annotation.JsonProperty;
 
 import java.util.Date;
 
@@ -19,6 +20,7 @@ public class EmployeeDto {
     private String address;
     private String tpNo;
     private UserRole role;
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     private String passWord;
     private String email;
     private Boolean isDisable;

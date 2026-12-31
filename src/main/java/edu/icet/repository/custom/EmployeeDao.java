@@ -11,6 +11,8 @@ import org.springframework.data.repository.query.Param;
 import java.util.Date;
 
 public interface EmployeeDao extends SuperDao, JpaRepository<EmployeeEntity,Integer> {
+    java.util.Optional<EmployeeEntity> findByEmail(String email);
+
     @Modifying
     @Transactional
     @Query(value = "UPDATE employee set is_disable=true, resignation_date= :resignationDate WHERE id= :id",nativeQuery = true)

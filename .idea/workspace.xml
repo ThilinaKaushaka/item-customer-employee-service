@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cac07bdb-b8fc-412e-a1a6-52579411c60b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/sonarlint.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/edu/icet/model/dto/employee/EmployeeDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/edu/icet/model/dto/employee/EmployeeDto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/edu/icet/model/entity/employee/EmployeeEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/edu/icet/model/entity/employee/EmployeeEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/edu/icet/repository/custom/EmployeeDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/edu/icet/repository/custom/EmployeeDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/edu/icet/service/custom/impl/EmployeeServiceImlp.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/edu/icet/service/custom/impl/EmployeeServiceImlp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/LOQ/Desktop/project/item-customer-employee-service" value="3OCNgxmSPiPKCvQMU2CE6xw9suT" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="94" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ThilinaKaushaka&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ThilinaKaushaka/item-customer-employee-service.git&quot;,
+    &quot;accountId&quot;: &quot;f98f61c1-ca2c-449c-a7ae-c71415fb1d88&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1341941140201763" />
+      <entry key="MS500" value="2.1520389411961736" />
+      <entry key="S2" value="2.7414174442676544" />
+      <entry key="S5" value="2.892170292603611" />
+      <entry key="S10" value="2.945324031120472" />
+      <entry key="S30" value="2.981602826530953" />
+      <entry key="S60" value="2.9907797600592114" />
+      <entry key="M2" value="2.99538445374962" />
+      <entry key="M5" value="2.998152477527771" />
+      <entry key="M10" value="2.9990760212963137" />
+      <entry key="M15" value="2.9993839658611217" />
+      <entry key="M30" value="2.999691958759777" />
+      <entry key="H1" value="2.9998459733367095" />
+      <entry key="H2" value="2.9999229851574998" />
+      <entry key="H4" value="2.9999614922010287" />
+      <entry key="D1" value="2.999993581981043" />
+      <entry key="W1" value="2.9999990831388645" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0631077739390387" />
+      <entry key="MS500" value="2.1194317991334626" />
+      <entry key="S2" value="2.730510199095086" />
+      <entry key="S5" value="2.88752259256589" />
+      <entry key="S10" value="2.9429498508792666" />
+      <entry key="S30" value="2.980799970915306" />
+      <entry key="S60" value="2.990376881798659" />
+      <entry key="M2" value="2.995182650668146" />
+      <entry key="M5" value="2.9980716687751126" />
+      <entry key="M10" value="2.99903560231897" />
+      <entry key="M15" value="2.9993570166304933" />
+      <entry key="M30" value="2.9996784825213303" />
+      <entry key="H1" value="2.999839234811654" />
+      <entry key="H2" value="2.9999196157935075" />
+      <entry key="H4" value="2.9999598074936653" />
+      <entry key="D1" value="2.999993301192959" />
+      <entry key="W1" value="2.999999043026195" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3O4HIlhCiZSRD5YKtGg9fMjEeHu" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "KEY_CHAT_IN_TOOLWINDOW": "false",
+    "Maven.item-customer-employee-service [clean...].executor": "Run",
+    "Maven.item-customer-employee-service [clean].executor": "Run",
+    "Maven.item-customer-employee-service [install].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.Main.executor": "Run",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/LOQ/Desktop/project/item-customer-employee-service",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "settings.sync",
+    "studio.ml.bot.history.legacyLocationsMigrated": "true"
+  }
+}]]></component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn clean" />
+      <command value="mvn install" />
+      <command value="mvn clean install" />
+    </option>
+  </component>
+  <component name="RunManager" selected="Application.Main">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <envs>
+        <env name="JWT_SECRET" value="JWT_SECRET=dev-only-example-jwt-secret-key-2026-change-me" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="edu.icet.Main" />
+      <module name="item-customer-employee-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="edu.icet.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="item-customer-employee-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="edu.icet.Main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="edu.icet.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.Main" />
+      <item itemvalue="Spring Boot.Main" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Spring Boot.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cac07bdb-b8fc-412e-a1a6-52579411c60b" name="Changes" comment="" />
+      <created>1798395841438</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798395841438</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
